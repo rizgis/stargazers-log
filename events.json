@@ -1,0 +1,38 @@
+[
+  {
+    "starredAt": "2025-02-14",
+    "repository": {
+      "name": "vitejs/vite",
+      "url": "https://github.com/vitejs/vite",
+      "description": "Next generation frontend tooling.",
+      "language": "TypeScript"
+    }
+  },
+  {
+    "starredAt": "2025-01-30",
+    "repository": {
+      "name": "astral-sh/ruff",
+      "url": "https://github.com/astral-sh/ruff",
+      "description": "An extremely fast Python linter and formatter.",
+      "language": "Rust"
+    }
+  },
+  {
+    "starredAt": "2024-12-08",
+    "repository": {
+      "name": "sindresorhus/ky",
+      "url": "https://github.com/sindresorhus/ky",
+      "description": "Tiny and elegant HTTP client based on the Fetch API.",
+      "language": "JavaScript"
+    }
+  },
+  {
+    "starredAt": "2024-11-19",
+    "repository": {
+      "name": "redis/redis",
+      "url": "https://github.com/redis/redis",
+      "description": "An in-memory database that persists on disk.",
+      "language": "C"
+    }
+  }
+]
